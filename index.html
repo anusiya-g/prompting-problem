@@ -578,7 +578,7 @@ Output JSON schema:
 
     <h2 style="font-size:20px;font-weight:700;margin-bottom:8px;">CASE: Denial of Service</h2>
     <p style="font-size:13.5px;color:var(--muted);max-width:760px;line-height:1.75;margin-bottom:20px;">
-      This is the source code appended to both prompts to analyze a Hacksaw-reported Denial of Service issue. The <code class="ic">getFrom()</code> implementation is truncated in the prompt — the full definition is not shown. See how each prompt handles that gap in its reasoning.
+      This is the source code appended to both prompts to analyze a Hacksaw-reported Denial of Service issue. Here <code class="ic"><strong style="color:var(--red);">getFrom()</strong></code> implementation is truncated in the prompt — the full definition is not shown. See how each prompt handles that gap in its reasoning.
     </p>
 
     <div style="font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:12px;">Source Code Appended to Both Prompts</div>
@@ -599,7 +599,7 @@ Output JSON schema:
         <div class="code-body">
           <div class="code-row"><span class="lnum">84</span><span style="color:#b8c8d8;">getLimit(limit): return limit &lt;= 0 || limit &gt;= 50 ? 50 : limit<span class="ann ann-grn">VISIBLE — bounded 1–50</span></span></div>
           <div class="trunc">· · · unrelated lines · · ·</div>
-          <div class="code-row"><span class="lnum">91</span><span style="color:#b8c8d8;">getFrom(from): <span style="color:var(--dim);">// implementation not shown in prompt</span><span class="ann ann-dim">TRUNCATED</span></span></div>
+<div class="code-row"><span class="lnum">91</span><span style="color:#b8c8d8;"><span style="color:var(--red);">getFrom(from)</span>: <span style="color:var(--text);">// implementation not shown in prompt</span><span class="ann ann-dim">TRUNCATED</span></span></div>
         </div>
       </div>
     </div>
